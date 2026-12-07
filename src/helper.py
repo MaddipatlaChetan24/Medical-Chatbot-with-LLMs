@@ -15,7 +15,6 @@ def clean_text(text: str) -> str:
 
     return text.strip()
 
-
 def split_text_into_chunks(
     text: str,
     chunk_size: int = 500,
